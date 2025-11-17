@@ -775,3 +775,9 @@ textarea:focus {
     flex-direction: column;
   }
 }
+
+@media (max-width: 600px) {
+  .hero-content {
+    padding: 0 1.8rem 3rem 1.8rem !important;
+  }
+}
